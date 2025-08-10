@@ -1,0 +1,15 @@
+
+import '../styles/globals.css';
+
+export const metadata = {
+  title: 'Landing Page',
+  description: 'A styled Next.js landing page',
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}

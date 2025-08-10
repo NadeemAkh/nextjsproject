@@ -1,0 +1,17 @@
+.header {
+  background: white;
+  border-bottom: 1px solid var(--border, #eee);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand a { font-weight:700; font-size:1.125rem; color:var(--primary-color); }
+.nav a { margin-left:1rem; color:var(--muted); }

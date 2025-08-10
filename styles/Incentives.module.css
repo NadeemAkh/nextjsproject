@@ -1,0 +1,5 @@
+.wrap { padding: 2.5rem 1rem; }
+.container { display:flex; gap:1rem; max-width:var(--max-width); margin:0 auto; }
+.box { flex:1; background:linear-gradient(180deg, #fff, #fbfdff); padding:1rem; border-radius:10px; text-align:center; box-shadow:0 6px 18px rgba(12,18,34,0.03); }
+.box h3 { margin-bottom:0.5rem; }
+@media (max-width:900px){ .container { flex-direction:column; } }
